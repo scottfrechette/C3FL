@@ -1,0 +1,19 @@
+{
+  "season": 2026,
+  "week": 12,
+  "model": "claude-sonnet-5-5",
+  "generated_at": "2026-12-02T00:22:48Z",
+  "reads": {
+    "Chris": "Chris sits at 9-3 with 100% playoff odds, and FVOA ranks the team first despite the hardest schedule in the league. Even a loss to David, where Chris is favored by 11, leaves those odds untouched. The only blemish is the bench: 23.7 points left there last week, including 38 from NE while KC started and scored 15.6.",
+    "Barrett": "Barrett is 9-3 with a playoff spot locked at 100%, but FVOA has the team fourth, two places below its second-place standing. The schedule has helped: 68% of random schedules would leave Barrett worse off, and only 8% would leave it better. Bobby is next, with Barrett favored by 12.5, and the bench left 21.1 points behind last week.",
+    "PFinn": "PFinn is 7-5 and third in both the standings and FVOA, so the model has no complaints. Odds slipped 7 points to 87%, which feels harsh for the second-highest scorer in the league. Beat Justin as a 14.5-point favorite and the odds go to 100%, lose and they drop to 52%.",
+    "Justin": "Justin is 7-5 and fourth in the standings, but FVOA ranks the team eighth and the schedule is the ninth-hardest, meaning among the easiest. Playoff odds fell 13 points to 22%, and the luck label says lucky. PFinn is next and Justin is a 14.5-point underdog with a 32% win probability. A win lifts the odds to 68% and a loss drops them to 6%.",
+    "Scott": "Scott is 6-6, and the luck label says unlucky: 61% of random schedules would have left him better off. FVOA ranks the team fifth, matching the standings, and playoff odds rose 8 points to 69%. Eric is next and Scott is a 17-point favorite, so a win means 84% and a loss means 31%. Math this clean is hard to argue with.",
+    "Diaz": "Diaz is 6-6 with 18% playoff odds, up 13 points, even though scoring runs 4.3% below the league average. The bench is a real problem: 31.1 points left behind last week and 202.3 on the season, both the most in the league. Car put up 22.1 there while Was started and scored 6. Josh is a near pick'em, and a win means 28% while a loss means 2%.",
+    "Bobby": "Bobby is 5-7 with 2% playoff odds, and the luck label says lucky, since 87% of random schedules would have left the team worse off. FVOA ranks Bobby ninth, scoring is 6.7% below average, and 176.1 points sit on the bench for the season, third most. Barrett is next, with Bobby a 12.5-point underdog and odds falling to 0% with a loss.",
+    "David": "David is 4-8 but FVOA ranks the team second, a six-spot gap from eighth place in the standings. The schedule is the culprit: it is the second hardest, the luck label says unlucky, and 84% of random schedules would have treated David better. Playoff odds are only 2%, and Chris is next with David an 11-point underdog at a 37% win probability.",
+    "Eric": "Eric is 4-8 with playoff odds at 0%, and FVOA ranks the team last. Scoring is 11.3% below the league average, so the record fits. The luck label says lucky anyway, and 199.7 points left on the bench is the second-most in the league. Scott is next, with Eric a 17-point underdog and a 30% win probability.",
+    "Josh": "Josh is 3-9 and last in the standings, yet FVOA ranks the team sixth, a four-spot gap. The luck label says unlucky: 93% of random schedules would have been kinder and none would have been worse. Josh has also had the most points scored against him of any team. Playoff odds are 0%, but Diaz is next and Josh is a slight 1.5-point favorite with a 51% win probability."
+  },
+  "review_flags": []
+}
