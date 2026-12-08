@@ -1,0 +1,19 @@
+{
+  "season": 2026,
+  "week": 13,
+  "model": "claude-sonnet-5-5",
+  "generated_at": "2026-12-08T21:16:34Z",
+  "reads": {
+    "Barrett": "Barrett sits first at 10-3 with playoff odds of 100%, though FVOA has the team third. The schedule has been kind: 92% of random schedules would leave Barrett ranked worse. Barrett is a 13.5-point underdog against Chris next, and the playoff odds stay at 100% win or lose.",
+    "Chris": "Chris is the strongest team by FVOA at +16.62, so the 9-4 record in second place undersells it. The schedule has been unkind, with 72% of random schedules leaving Chris ranked higher. Playoff odds are 100%, and Barrett as a 13.5-point underdog is a comfortable test.",
+    "Justin": "Justin jumped 32 points to 54% playoff odds, sitting third at 8-5 on scoring 0.6% below average. FVOA ranks the team seventh, and 88% of random schedules would leave Justin worse off. Beating Bobby lifts the odds to 76%, while a loss drops them to 40%.",
+    "PFinn": "PFinn fell 22 points to 65% playoff odds, and the 30.7 points left on the bench this week, the most in the league, did not help. At 7-6 and fourth, the team is about even on schedule luck. Diaz is next with PFinn favored by 8: a win means 89%, a loss means 17%.",
+    "Scott": "Scott sits fifth at 7-6 with 77% playoff odds, up 8 points, while FVOA likes the team a bit more at fourth. The schedule has been unkind: 63% of random schedules would leave Scott ranked higher, and opponents have scored more against Scott than against anyone else. Josh is next, with 96% on a win and 46% on a loss.",
+    "Diaz": "Diaz has 4% playoff odds after dropping 14 points, and a loss to PFinn takes that to 0%. The team has left 223.4 points on its bench this season, the most in the league, which is a lot of lineup to waste at 6-7. FVOA rates Diaz eighth, below its sixth-place standing.",
+    "David": "David is underrated: 5-8 despite scoring 3.4% above the league average. FVOA ranks the team second, the schedule has been the hardest in the league, and 82% of random schedules would have treated David better. Playoff odds are 0%, so beating Eric as a 22.5-point favorite is strictly for pride.",
+    "Bobby": "Bobby has 0% playoff odds at 5-8, and scoring 7.6% below average says the record is about right. FVOA ranks the team ninth, and 75% of random schedules would have left Bobby worse off. The last bit of relevance is spoiling Justin's night as a 3-point underdog.",
+    "Josh": "Josh is 4-9 with 0% playoff odds, but FVOA ranks the team sixth, three spots above its ninth-place standing. The schedule has been unkind, with 88% of random schedules leaving Josh better off, though scoring 3.5% below average limits the sympathy. Josh is a 5-point underdog to Scott, and a win would cut Scott's odds from 96% to 46%.",
+    "Eric": "Eric is 4-9 with 0% playoff odds, last in both the standings and FVOA at -11.95. Scoring 9.9% below average is bad enough, yet the team has also left 205.8 points on its bench, second most in the league. David, a 22.5-point favorite, is next."
+  },
+  "review_flags": []
+}
