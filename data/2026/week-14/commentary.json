@@ -1,0 +1,10 @@
+{
+  "season": 2026,
+  "week": 14,
+  "mode": "weekly",
+  "model": "claude-sonnet-5-5",
+  "generated_at": "2026-12-16T06:07:55Z",
+  "bullets": ["FVOA's strongest team is David at 15.1 points better than average, and he's sitting 7th at 6-8 with 0% playoff odds. That 6-spot gap between FVOA and the standings is the biggest in the league, and 92% of random schedules would have left him ranked higher than 7th. He also drew the hardest schedule in the league, so the model has real sympathy, but sympathy doesn't get you into the playoffs.", "Barrett, Chris, and Justin have all clinched. Barrett has a lock on the 1st seed and Chris is ~74% to land 2nd. Justin is in 3rd place with the 7th strongest team, below average at -4.6, and he draws Chris at -18.5 next week. Good for him, but FVOA doesn't expect that to go well.", "The last playoff spot is down to Scott at ~83% and PFinn at ~17%, and PFinn's odds fell by 50 points this week. Scott gets to ~100% with a win over Diaz (62% for him) and drops to ~54% with a loss. PFinn only gets to ~25% if he beats Bobby, because he'd still need help, and he's at 0% with a loss.", "Bench watch: PFinn left 27.5 points on his bench, 2nd most this week, because Sam Darnold scored 37.8 while Joe Burrow started and scored 13.2. Diaz left the most with 30.5 after Bryce Young put up 34.1 on the bench while Jayden Daniels scored 16.1 in the lineup. Diaz also leads the league in points left on the bench all season at 253.9, so this is a lifestyle for him.", "Eric is ~72% to finish last at 4-10, with Josh at ~22%. Josh is actually the 6th strongest team and has had one of the unluckiest schedules, while Eric is 9th strongest and scoring 7.7% below average. Josh gets David next week as a 17-point underdog, so don't expect the model to bail him out."],
+  "commish_corner": "Commish has locked up the 1st seed at 11-3 and is scoring 5.7% above the league average, even though FVOA only has him as the 3rd strongest team. Random schedules would have left him ranked lower 88% of the time, so FVOA says he's been the lucky one this year, and he's a 64% favorite against Eric next week.",
+  "review_flags": []
+}
