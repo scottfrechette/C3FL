@@ -1,0 +1,19 @@
+{
+  "season": 2026,
+  "week": 15,
+  "model": "claude-sonnet-5-5",
+  "generated_at": "2026-12-22T18:34:43Z",
+  "reads": {
+    "Barrett": "Barrett is already a lock at 100% playoff odds, sitting first in the standings at 11-3. FVOA is less romantic and ranks them third, and the schedule has been kind: 88% of random schedules would leave them lower than this one has. Eric is next, with Barrett a 11.5-point favorite.",
+    "Chris": "Chris owns the league's top scoring total and the most impressive record for the schedule played, per strength of record. At 9-5 they are second in the standings with 100% playoff odds, and FVOA ranks them second too. The schedule label says unlucky, so the record could easily be better. Justin is next, and Chris is an 18.5-point favorite.",
+    "Justin": "Justin jumped 45 points in playoff odds this week and now sits at 100%, which is a nice way to cash in a 9-5 record. FVOA ranks them seventh, the scoring is only about average, and the schedule label says lucky. Chris is next, and Justin is an 18.5-point underdog with a 28% chance.",
+    "Scott": "Scott sits fourth at 8-6 with 83% playoff odds, and FVOA agrees on fourth, which is rare enough to mention. The schedule has been about even, so there is no excuse available either way. Beat Diaz as a 10-point favorite and the odds go to 100%. Lose, and they fall to 54%.",
+    "PFinn": "PFinn is 7-7 with 17% playoff odds, down 50 points this week, despite scoring 2.7% above the league average. FVOA ranks them fifth, right where the standings do, so the model has no rescue story. Bobby is next, and a win only lifts the odds to 25%. A loss takes them to 0%.",
+    "Diaz": "Diaz is 7-7 with playoff odds at 0%, and FVOA is not surprised. It ranks them eighth against a sixth-place standing, they score 5% below the league average, and the schedule label says lucky. They also lead the league in points left on the bench, which is a hard trophy to defend. Scott is next, with Diaz a 10-point underdog.",
+    "David": "David is the model's favorite child: first in FVOA, but seventh in the standings at 6-8 with 0% playoff odds. The record is flagged underrated, with scoring 5.3% above average, and 92% of random schedules would have treated them better. Josh is next, and David is a 17-point favorite. It is a bit late for that to matter.",
+    "Bobby": "Bobby is 5-9 with 0% playoff odds, and the record and the scoring agree: points scored are 9.7% below the league average. FVOA ranks them last, two spots below their eighth-place standing, and the schedule label says lucky. PFinn is next, with Bobby an 11.5-point underdog and a 36% chance.",
+    "Josh": "Josh is 4-10 with 0% playoff odds, ranked ninth in the standings and sixth by FVOA. The schedule label says unlucky, and only one team has had more points scored against it. Scoring is still 3.8% below average, so the model offers sympathy, not a defense. David is next, with Josh a 17-point underdog.",
+    "Eric": "Eric is last in the standings at 4-10, with 0% playoff odds and scoring 7.7% below the league average. FVOA ranks them ninth, so the standings are roughly honest. The schedule label says unlucky, with 81% of random schedules treating them better. Barrett is next, with Eric an 11.5-point underdog at 36%."
+  },
+  "review_flags": []
+}
